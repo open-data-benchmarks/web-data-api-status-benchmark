@@ -1,0 +1,82 @@
+vendor_key,vendor_name,domain,category,state,http_status,latency_ms,feed_type,incidents_logged,active_incident_count,latest_incident_title,latest_incident_created_at,tracked_price_points,community_error_signals_7d,terms_http_status,public_entity_disclosed,status_url
+apify,Apify,apify.com,scraper,operational,200,411,statuspage,50,0,Degraded Actor performance,2026-12-09 16:04:23,15,23,200,true,https://status.apify.com
+serpapi,SerpAPI,serpapi.com,search,outage,200,352,statuspage,50,6,[Google AI Overview API] Returns no results for related questions,2026-12-19 13:34:02,5,10,200,true,https://status.serpapi.com
+tavily,Tavily,tavily.com,search,operational,200,262,statuspage,10,0,API Service Disruption,2026-12-15 16:57:39,3,13,,,https://status.tavily.com
+firecrawl,Firecrawl,firecrawl.dev,search,operational,200,712,betterstack,2,2,/scrape is timing out,2026-11-27 12:25:00,14,31,,,https://status.firecrawl.dev
+brightdata,Bright Data,brightdata.com,scraper,operational,200,552,html,0,0,,,15,3,200,true,https://brightdata.com/network-status
+oxylabs,Oxylabs,oxylabs.io,scraper,operational,200,82,html,0,0,,,15,4,,,https://oxylabs.io
+zyte,Zyte,zyte.com,scraper,operational,200,362,statuspage,50,0,Web Dashboard and Periodic Jobs are down,2026-10-28 15:15:28,15,0,,,https://status.zyte.com
+zenrows,ZenRows,zenrows.com,scraper,operational,200,717,betterstack,1,1,Degraded performance for our services,2026-12-01 18:38:05,6,0,,,https://status.zenrows.com
+scrapingbee,ScrapingBee,scrapingbee.com,scraper,operational,200,490,statuspage,7,0,Increased latency on js and no-js scrapers,2026-11-12 08:51:02,10,2,,,https://status.scrapingbee.com
+scraperapi,ScraperAPI,scraperapi.com,scraper,operational,200,993,html,0,0,,,12,0,,,https://status.scraperapi.com/
+scrapingdog,Scrapingdog,scrapingdog.com,scraper,operational,200,396,html,0,0,,,15,0,,,https://scrapingdog.com
+serper,Serper,serper.dev,search,operational,200,1649,html,0,0,,,0,3,,,https://status.serper.dev/
+dataforseo,DataForSEO,dataforseo.com,search,operational,200,881,html,0,0,,,8,3,,,https://status.dataforseo.com/
+exa,Exa,exa.ai,search,operational,200,322,instatus,0,0,,,15,1,,,https://status.exa.ai
+jina,Jina AI,jina.ai,search,operational,200,411,statuspage,50,0,Degraded performance: jina-clip-v2,2026-12-18 23:20:12,7,8,,,https://status.jina.ai
+searchapi,SearchApi.io,searchapi.io,search,operational,200,1451,html,0,0,,,15,0,,,https://status.searchapi.io/
+zenserp,Zenserp,zenserp.com,search,operational,200,55,html,0,0,,,12,0,,,https://zenserp.com
+linkup,Linkup,linkup.so,search,operational,200,944,statuspage,0,0,,,9,0,,,https://status.linkup.so
+perplexity,Perplexity,perplexity.ai,search,operational,200,1403,html,0,0,,,0,0,,,https://status.perplexity.ai/
+you,You.com,you.com,search,operational,200,425,statuspage,11,0,Authentication Outage,2026-10-05 06:25:58,12,0,,,https://status.you.com
+brave,Brave,brave.com,search,operational,200,771,betterstack,0,0,,,12,0,,,https://status.brave.com
+tikhub,TikHub,tikhub.io,social,operational,200,439,html,0,0,,,15,23,200,true,https://tikhub.io
+justoneapi,JustOneAPI,justoneapi.com,social,operational,200,462,html,0,0,,,0,4,404,false,https://justoneapi.com
+mediacrawler,MediaCrawler,github.com/NanmiCoder/MediaCrawler,social,operational,200,548,html,0,0,,,0,0,,,https://github.com/NanmiCoder/MediaCrawler
+rapidapi,RapidAPI,rapidapi.com,marketplace,operational,200,478,html,0,0,,,0,3,,,https://status.rapidapi.com/
+ensembledata,EnsembleData,ensembledata.com,social,operational,200,707,html,0,0,,,6,0,,,https://ensembledata.com
+scrapecreators,ScrapeCreators,scrapecreators.com,social,operational,200,37,html,0,0,,,15,0,200,true,https://scrapecreators.com
+2captcha,2Captcha,2captcha.com,captcha,operational,200,478,statuspage,12,0,Heavy DDoS,2026-07-28 20:46:59,7,0,,,https://status.2captcha.com
+capsolver,CapSolver,capsolver.com,captcha,operational,200,878,betterstack,0,0,,,7,0,,,https://status.capsolver.com
+capmonster,CapMonster,capmonster.cloud,captcha,operational,200,1545,html,0,0,,,0,0,,,https://capmonster.cloud
+anticaptcha,Anti-Captcha,anti-captcha.com,captcha,operational,200,662,html,0,0,,,9,0,,,https://anti-captcha.com
+deathbycaptcha,DeathByCaptcha,deathbycaptcha.com,captcha,operational,200,1399,html,0,0,,,7,0,,,https://deathbycaptcha.com
+nopecha,NopeCHA,nopecha.com,captcha,degraded,200,923,statuspage,9,1,FunCAPTCHA Low Recognition Quality,2026-05-01 00:00:00,8,0,,,https://status.nopecha.com
+nextcaptcha,NextCaptcha,nextcaptcha.com,captcha,operational,200,918,html,0,0,,,0,0,,,https://nextcaptcha.com
+solvecaptcha,SolveCaptcha,solvecaptcha.com,captcha,operational,200,963,html,0,0,,,8,0,,,https://solvecaptcha.com
+ezcaptcha,EzCaptcha,ez-captcha.com,captcha,operational,200,356,html,0,0,,,13,0,,,https://ez-captcha.com
+capzy,Capzy,capzy.io,captcha,unreachable,0,9,html,0,0,,,0,0,,,https://capzy.io
+azcaptcha,AZcaptcha,azcaptcha.com,captcha,operational,200,642,html,0,0,,,15,0,,,https://azcaptcha.com
+truecaptcha,TrueCaptcha,truecaptcha.org,captcha,operational,200,70,html,0,0,,,0,0,,,https://truecaptcha.org
+bestcaptchasolver,BestCaptchaSolver,bestcaptchasolver.com,captcha,operational,200,980,html,0,0,,,0,0,,,https://bestcaptchasolver.com
+scrapfly,Scrapfly,scrapfly.io,scraper,operational,200,547,html,0,0,,,15,1,,,https://scrapfly.io
+decodo,Decodo,decodo.com,scraper,degraded,200,252,instatus,1,1,Partial outage affecting ISP proxy latency in the US,2026-12-01 23:50:10,15,0,,,https://status.decodo.com
+phantombuster,PhantomBuster,phantombuster.com,scraper,operational,200,607,statuspage,4,0,Database outage,2025-05-21 21:02:53,0,1,,,https://status.phantombuster.com
+octoparse,Octoparse,octoparse.com,scraper,operational,200,1007,html,0,0,,,15,0,,,https://octoparse.com
+netnut,NetNut,netnut.io,scraper,operational,200,69,html,0,0,,,0,0,,,https://status.netnut.io/
+soax,SOAX,soax.com,scraper,operational,200,450,html,0,0,,,15,0,,,https://soax.com
+nimble,Nimble,nimbleway.com,scraper,operational,200,309,instatus,0,0,,,7,0,,,https://status.nimbleway.com
+proxyempire,ProxyEmpire,proxyempire.io,scraper,operational,200,569,html,0,0,,,15,0,,,https://status.proxyempire.io/
+iproyal,IPRoyal,iproyal.com,scraper,operational,200,753,betterstack,0,0,,,6,0,,,https://status.iproyal.com
+crawl4ai,Crawl4AI,crawl4ai.com,scraper,operational,200,280,html,0,0,,,15,0,,,https://status.crawl4ai.com/
+stagehand,Stagehand,stagehand.dev,scraper,operational,200,173,html,0,0,,,0,0,,,https://stagehand.dev/
+browserbase,Browserbase,browserbase.com,scraper,operational,200,436,statuspage,25,0,Dashboard outage,2026-05-26 21:34:17,15,0,,,https://status.browserbase.com
+diffbot,Diffbot,diffbot.com,scraper,operational,200,1193,html,0,0,,,8,0,,,https://status.diffbot.com/
+webshare,Webshare,webshare.io,scraper,operational,200,294,statuspage,25,0,API and proxies degraded,2026-11-12 21:20:02,15,0,,,https://status.webshare.io
+serpstack,Serpstack,serpstack.com,search,operational,200,888,html,0,0,,,7,0,,,https://status.serpstack.com/
+valueserp,ValueSERP,valueserp.com,search,operational,200,1229,html,0,0,,,8,0,,,https://valueserp.com/
+scaleserp,ScaleSERP,scaleserp.com,search,operational,200,1154,html,0,0,,,11,0,,,https://scaleserp.com/
+hasdata,HasData,hasdata.com,scraper,operational,200,1215,html,0,0,,,15,0,,,https://status.hasdata.com/
+rayobyte,Rayobyte,rayobyte.com,scraper,operational,200,655,html,0,0,,,15,0,,,https://rayobyte.com/
+nodemaven,NodeMaven,nodemaven.com,scraper,operational,200,570,statuspage,25,0,Mobile Proxies Outage,2026-12-16 16:46:29,15,0,,,https://status.nodemaven.com
+scrapingant,ScrapingAnt,scrapingant.com,scraper,operational,200,730,html,0,0,,,7,0,,,https://scrapingant.com/
+packetstream,PacketStream,packetstream.io,scraper,operational,200,826,html,0,0,,,15,0,,,https://packetstream.io/
+crawlbase,Crawlbase,crawlbase.com,scraper,operational,200,941,html,0,0,,,15,0,,,https://status.crawlbase.com/
+scrapeowl,ScrapeOwl,scrapeowl.com,scraper,operational,200,1028,html,0,0,,,3,0,,,https://status.scrapeowl.com/
+qovia,Qovia,qovia.ai,social,outage,200,250,html,1,1,"Cloudflare HTTP 502 Bad Gateway on /v1/raw/xiaohongshu/{search,note} (4/4 requests failed, 0% availability)",2026-12-19 16:56:00,6,0,200,false,https://qovia.ai
+rnote,Rnote,rnote.dev,social,operational,200,463,html,0,0,,,3,0,404,false,https://rnote.dev
+ksapisrv,KsApiSrv,ksapisrv.net,social,operational,200,1008,html,0,0,,,0,0,404,false,https://ksapisrv.net
+catchat,CatChat,catchat.dev,social,operational,200,1048,html,0,0,,,0,0,404,false,https://catchat.dev
+unitbytes,UnitBytes,unitbytes.com,social,operational,200,140,html,0,0,,,0,0,404,false,https://unitbytes.com
+socialdatax,SocialDataX,socialdatax.com,social,operational,200,735,html,0,0,,,0,0,404,false,https://socialdatax.com
+redfox,RedFox,redfox.hk,social,operational,200,446,html,0,0,,,0,0,200,false,https://redfox.hk
+tmapi,TMAPI,tmapi.top,social,operational,200,1360,html,0,0,,,0,0,200,true,https://tmapi.top
+supadata,Supadata,supadata.ai,social,operational,200,709,betterstack,0,0,,,0,0,200,true,https://status.supadata.ai
+transcriptapi,TranscriptAPI,transcriptapi.com,social,operational,200,283,html,0,0,,,0,0,200,true,https://transcriptapi.com
+dumplingai,Dumpling AI,dumplingai.com,social,operational,200,425,html,0,0,,,0,0,200,false,https://dumplingai.com
+tubetranscript,TubeTranscript,tubetranscript.io,social,operational,200,746,html,0,0,,,0,0,200,true,https://tubetranscript.io
+socialfetch,SocialFetch,socialfetch.dev,social,operational,200,790,betterstack,0,0,,,0,0,200,true,https://status.socialfetch.dev
+socialcrawl,SocialCrawl,socialcrawl.dev,social,operational,200,333,html,0,0,,,0,0,200,true,https://socialcrawl.dev
+okdata,OKData,okdata.online,social,degraded,200,177,html,1,1,"HTTP 404 empty-result requests still billed ($0.045/call = $45/1K on Xiaohongshu; 15,759ms latency)",2026-12-19 16:57:00,0,0,200,false,https://okdata.online
+feedmcp,FeedMCP,feedmcp.com,social,degraded,200,445,html,1,1,"29,319ms (29.3s) tail latency on Xiaohongshu search returning fallback items billed $0.04 ($40/1K, fallback up to $120/1K)",2026-12-19 16:57:00,0,0,200,true,https://feedmcp.com
+dataxapi,DataXAPI,dataxapi.com,social,operational,200,100,html,1,0,Inconsistent 404 billing ($0.00 on XHS 404 vs $0.0020 billed on TikTok 404; $20/1K XHS & Douyin),2026-12-19 16:58:00,15,0,200,true,https://dataxapi.com
